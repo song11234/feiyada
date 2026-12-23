@@ -1,0 +1,9 @@
+[Unit]
+Description=FeiYaDa consistent database and media backup
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/feiyada/current/deploy/backup.sh
+Nice=10
+IOSchedulingClass=idle

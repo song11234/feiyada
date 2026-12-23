@@ -1,0 +1,1 @@
+<view class="page"><view class="section-title">{{title}}</view><view class="detail-body">{{text}}</view></view>

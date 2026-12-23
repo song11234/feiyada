@@ -1,0 +1,13 @@
+node_modules/
+releases/dist/
+releases/previous-dist/
+releases/review/
+storage/data/*
+!storage/data/.gitkeep
+storage/uploads/*
+!storage/uploads/.gitkeep
+.env
+*.log
+.deployment/
+storage/backups/
+docs/business/*.docx

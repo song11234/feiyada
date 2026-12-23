@@ -1,0 +1,63 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/products/index",
+    "pages/scan/index",
+    "pages/service/index",
+    "pages/mine/index",
+    "pages/trace/index",
+    "pages/cases/index",
+    "pages/detail/index",
+    "pages/repair/index",
+    "pages/tickets/index",
+    "pages/policy/index",
+    "pages/brand/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "菲亚达门窗",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f5f7f1"
+  },
+  "tabBar": {
+    "color": "#8c9d7a",
+    "selectedColor": "#214f3e",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页",
+        "iconPath": "assets/home.png",
+        "selectedIconPath": "assets/home-active.png"
+      },
+      {
+        "pagePath": "pages/products/index",
+        "text": "产品",
+        "iconPath": "assets/products.png",
+        "selectedIconPath": "assets/products-active.png"
+      },
+      {
+        "pagePath": "pages/scan/index",
+        "text": "溯源",
+        "iconPath": "assets/scan.png",
+        "selectedIconPath": "assets/scan-active.png"
+      },
+      {
+        "pagePath": "pages/service/index",
+        "text": "服务",
+        "iconPath": "assets/service.png",
+        "selectedIconPath": "assets/service-active.png"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的",
+        "iconPath": "assets/mine.png",
+        "selectedIconPath": "assets/mine-active.png"
+      }
+    ]
+  },
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents",
+  "sitemapLocation": "sitemap.json"
+}

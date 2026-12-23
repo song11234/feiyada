@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily FeiYaDa backup
+
+[Timer]
+OnCalendar=*-*-* 03:45:00 Asia/Shanghai
+RandomizedDelaySec=5m
+Persistent=true
+
+[Install]
+WantedBy=timers.target

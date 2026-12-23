@@ -1,0 +1,12 @@
+{
+  "appid": "touristappid",
+  "projectname": "菲亚达门窗",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "./",
+  "setting": {
+    "es6": true,
+    "minified": true,
+    "postcss": true,
+    "urlCheck": true
+  }
+}

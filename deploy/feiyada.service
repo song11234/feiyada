@@ -1,0 +1,27 @@
+[Unit]
+Description=FeiYaDa shared API service
+After=network.target
+
+[Service]
+Type=simple
+User=feiyada
+Group=feiyada
+WorkingDirectory=/opt/feiyada/current
+EnvironmentFile=/etc/feiyada.env
+Environment=NODE_OPTIONS=--max-old-space-size=192
+ExecStartPre=/usr/bin/test -f /var/lib/feiyada/data/platform.sqlite
+ExecStart=/opt/feiyada/runtime/bin/node server/index.mjs
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+UMask=0027
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/feiyada
+MemoryMax=384M
+TasksMax=80
+
+[Install]
+WantedBy=multi-user.target

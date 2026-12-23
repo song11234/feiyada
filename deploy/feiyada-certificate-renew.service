@@ -1,0 +1,7 @@
+[Unit]
+Description=Renew FeiYaDa HTTPS certificate
+After=network-online.target nginx.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/taskbridge/certbot/bin/certbot renew --quiet --cert-name feiyada-domain

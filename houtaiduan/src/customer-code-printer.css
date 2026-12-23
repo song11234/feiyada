@@ -1,0 +1,391 @@
+.customer-code-printer {
+  padding: 24px 28px;
+}
+.code-printer-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 22px;
+  color: #6b785a;
+}
+.code-printer-intro h3 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #46543a;
+}
+.code-printer-intro p {
+  font-size: 12px;
+  margin-top: 9px;
+  line-height: 1.9;
+  color: #6b785e;
+}
+.code-printer-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  border: 1px solid #dfe5d6;
+  border-radius: 4px;
+  color: #7e8b70;
+}
+.code-printer-search input {
+  border: 0;
+  padding: 12px 0;
+  font-size: 12px;
+  background: transparent;
+}
+.code-printer-search:focus-within {
+  outline: 2px solid #a3b18d;
+  outline-offset: 1px;
+}
+.code-printer-search input:focus {
+  outline: none;
+}
+.code-printer-selection-tools {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  padding: 17px 0;
+  color: #687858;
+  font-size: 11px;
+}
+.code-printer-selection-tools > span {
+  flex: 1;
+}
+.code-printer-selection-tools b {
+  font-weight: 600;
+}
+.code-printer-selection-tools button {
+  font-size: 11px;
+  color: #687d51;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.code-printer-client-list {
+  max-height: 380px;
+  overflow-y: auto;
+  border: 1px solid #e4e9db;
+  border-radius: 4px;
+  overscroll-behavior: contain;
+}
+.code-printer-client {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 17px 19px;
+  border-bottom: 1px solid #e8ecdf;
+  cursor: pointer;
+  background: white;
+}
+.code-printer-client:last-child {
+  border-bottom: 0;
+}
+.code-printer-client.selected {
+  background: #f2f5e9;
+}
+.code-printer-client > input {
+  width: 16px;
+  height: 16px;
+  accent-color: #596d43;
+}
+.code-printer-client > span:first-of-type {
+  flex: 1;
+  min-width: 0;
+}
+.code-printer-client b {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #536346;
+}
+.code-printer-client small {
+  display: block;
+  font-size: 10px;
+  color: #6e7f5c;
+  margin-top: 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.code-printer-client > span:last-child {
+  font-size: 11px;
+  color: #6c7e59;
+  white-space: nowrap;
+}
+.code-printer-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 20px;
+  border-top: 1px solid #e4ead9;
+  margin-top: 20px;
+}
+.code-printer-footer .web-button {
+  font-size: 12px;
+}
+.code-printer-preview-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 23px;
+  font-size: 12px;
+  color: #697d54;
+}
+.code-printer-preview-heading > button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+}
+.customer-code-print-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.customer-code-label {
+  border: 1px solid #e0e7d3;
+  text-align: center;
+  padding: 20px 13px;
+  background: #fff;
+  break-inside: avoid;
+}
+.code-label-brand {
+  width: 125px;
+  height: 42px;
+  object-fit: contain;
+  margin: 0 auto 15px;
+}
+.customer-code-label > h3 {
+  font-size: 15px;
+  font-weight: 500;
+  color: #4e653c;
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+.customer-code-image {
+  width: 100%;
+  max-width: 200px;
+  margin: 0 auto 14px;
+}
+.customer-code-label > b {
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  color: #637852;
+}
+.customer-code-label > p {
+  font-size: 9px;
+  color: #70845e;
+  margin-top: 10px;
+}
+.code-label-download {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  font-size: 10px;
+  color: #6b8358;
+  margin: 15px auto 0;
+}
+.code-printer-note {
+  font-size: 10px;
+  color: #778464;
+  line-height: 1.9;
+  margin: 19px 0 0;
+}
+@media (max-width: 760px) {
+  .customer-code-printer {
+    padding: 22px;
+  }
+  .customer-code-print-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .customer-code-label {
+    padding: 16px 9px;
+  }
+  .code-printer-preview-heading {
+    align-items: flex-start;
+    font-size: 10px;
+    gap: 15px;
+  }
+  .code-printer-preview-heading button {
+    font-size: 11px;
+  }
+  .code-printer-intro p {
+    font-size: 11px;
+  }
+  .code-printer-client {
+    padding: 16px 13px;
+  }
+  .code-printer-selection-tools {
+    gap: 11px;
+    font-size: 10px;
+  }
+  .code-printer-selection-tools button {
+    font-size: 10px;
+  }
+  .code-printer-client-list {
+    max-height: 42dvh;
+  }
+  .code-label-brand {
+    width: 100px;
+  }
+  .customer-code-label > h3 {
+    font-size: 13px;
+  }
+  .customer-code-label > b {
+    font-size: 8px;
+  }
+  .customer-code-label > p {
+    font-size: 8px;
+  }
+  .code-printer-footer .web-button {
+    font-size: 11px;
+    padding: 11px 14px;
+  }
+}
+@media print {
+  body:has(.customer-code-printer) .web-overlay {
+    visibility: visible;
+    position: absolute;
+    inset: 0;
+    background: white;
+    backdrop-filter: none;
+    display: block;
+    padding: 0;
+  }
+  body:has(.customer-code-printer) .web-dialog {
+    visibility: visible;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    max-height: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+  }
+  body:has(.customer-code-printer) .web-dialog > header,
+  body:has(.customer-code-printer) .code-printer-footer,
+  body:has(.customer-code-printer) .code-printer-preview-heading,
+  body:has(.customer-code-printer) .code-printer-note,
+  body:has(.customer-code-printer) .code-label-download {
+    display: none !important;
+  }
+  .customer-code-printer {
+    padding: 0;
+  }
+  .customer-code-print-grid,
+  .customer-code-print-grid * {
+    visibility: visible;
+  }
+  .customer-code-print-grid {
+    padding: 15mm;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8mm;
+  }
+  .customer-code-label {
+    padding: 5mm;
+    break-inside: avoid;
+  }
+  .customer-code-image {
+    width: 42mm;
+    max-width: 100%;
+  }
+  .code-label-brand {
+    width: 30mm;
+  }
+  .customer-code-label h3 {
+    font-size: 11pt;
+  }
+}
+@media print {
+  body:has(.customer-code-printer) {
+    overflow: visible !important;
+    height: auto !important;
+  }
+}
+/* Only the content scrolls: title and actions never leave the top of the window. */
+.customer-code-printer-dialog {
+  display: flex;
+  flex-direction: column;
+  max-height: 90dvh;
+  overflow: hidden;
+}
+.customer-code-printer-dialog > header {
+  flex-shrink: 0;
+  position: relative;
+  gap: 20px;
+}
+.customer-code-printer-dialog > header > h2 {
+  flex-shrink: 0;
+}
+.customer-code-printer-dialog > .customer-code-printer {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  flex: 1;
+}
+.code-printer-top-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.code-printer-top-actions > .web-button {
+  font-size: 12px;
+  min-height: 37px;
+  padding: 9px 13px;
+  gap: 7px;
+}
+.customer-code-printer-dialog .code-printer-client-list {
+  max-height: none;
+  overflow: visible;
+}
+.customer-code-printer-dialog .code-printer-preview-heading {
+  margin-bottom: 20px;
+}
+.customer-code-printer-dialog .code-printer-intro {
+  margin-top: 0;
+}
+@media (max-width: 760px) {
+  .customer-code-printer-dialog {
+    max-height: 94dvh;
+  }
+  .customer-code-printer-dialog > header {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 13px;
+  }
+  .customer-code-printer-dialog > header > .web-dialog-header-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .code-printer-top-actions {
+    flex: 1;
+    gap: 7px;
+    justify-content: flex-start;
+  }
+  .code-printer-top-actions > .web-button {
+    font-size: 10px;
+    min-height: 34px;
+    padding: 8px 11px;
+  }
+  .customer-code-printer-dialog > .customer-code-printer {
+    padding: 20px 22px;
+  }
+}
+@media print {
+  body:has(.customer-code-printer) .customer-code-printer-dialog {
+    display: block !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .customer-code-printer-dialog > .customer-code-printer {
+    height: auto !important;
+    overflow: visible !important;
+    max-height: none !important;
+    padding: 0 !important;
+  }
+}
